@@ -309,12 +309,52 @@ Internal logic (core/server) is **not included** and remains private.
 
 ## 7.14 Author’s Declaration
 
-This original doctrine serves as the official source defining the philosophy, specifications, and structural framework of the PMP (Prisem Programming Method), centered around the separation of Semantics, Grammar, and Execution.
- 
-This doctrine includes the Outer Structure OS and related specifications, standards, and derivative structures associated with it.
- 
-Internal logic (core/server) remains private and is not included in this doctrine.
- 
-All concepts, structures, grammar definitions, specifications, and related systems described in this doctrine constitute an original framework proposed, defined, and systematized by the author, S.  
-**Implementation, application, or commercial use of these concepts requires prior authorization and licensing from the author.**
+---
+
+## Copyright & License
+
+**Original Author: S**  
+**Scope: PMP (Prisem Programming Method) and Related Frameworks**
+
+This repository serves as the official original specification documenting the philosophy of PMP (Prisem Programming Method), the Outer Structure OS, grammar specifications, Black Box Architecture, and related structural frameworks.
+
+The original author, S, reserves all rights recognized under applicable law in the texts, specifications, diagrams, and other copyrightable materials contained in this repository.
+
+Internal implementation logic (core/server) remains private and is not included in this repository.
+
+### Permitted Uses
+
+The following activities are permitted free of charge, subject to the specified conditions:
+
+- Reading, studying, and researching this specification.
+- Personal, non-commercial technical evaluation and proof-of-concept (PoC) testing.
+- Non-commercial evaluation using AI tools under the individual's control.
+- Lawful quotation and introduction of this specification with appropriate attribution.
+
+### Uses Requiring Prior Authorization
+
+The following activities require prior written authorization from the original author, S, where such authorization is legally required:
+
+- Commercial use of protected implementations, documentation, or other licensed materials.
+- Reproduction, modification, or redistribution beyond the permitted scope.
+- Distribution of products or services incorporating protected materials.
+- Unauthorized AI-assisted reproduction, adaptation, product development, or commercial exploitation.
+- Sublicensing in violation of applicable license terms.
+
+### Use by AI Systems
+
+This license does not seek to prevent AI systems from reading, understanding, explaining, researching, or conducting personal, non-commercial technical evaluations of PMP.
+
+However, automated generation, autonomous decision-making, or automated processing by AI systems cannot, by itself, be used to circumvent applicable copyrights or valid licensing conditions.
+
+The use of AI does not eliminate rights and obligations established under applicable law or valid contractual agreements.
+
+Publication of this specification does not constitute unrestricted permission for implementation, commercial exploitation, or redistribution.
+
+**For the complete licensing terms, please refer to [LICENSE_EN.md](LICENSE_EN.md).**
+
+> **Note:** This license does not restrict uses permitted under applicable law or independently created works.
+
+---
+
 
