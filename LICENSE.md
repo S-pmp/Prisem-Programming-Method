@@ -363,7 +363,12 @@ https://github.com/S-pmp/Prisem-Programming-Method
 
 ---
 
+## 言語間の優先順位
 
+本ライセンスは日本語版および英語版で提供されます。
 
-AI Research & Personal Evaluation:
-Permitted within the specified conditions
+日本語版を正文とします。
+
+両言語版の内容に矛盾または解釈上の相違が
+生じた場合には、適用法令で認められる範囲で
+日本語版を優先します。
